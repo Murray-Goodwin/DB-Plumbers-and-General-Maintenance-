@@ -68,8 +68,10 @@ h1{font-size:clamp(2.7rem,min(5.8vw,12svh),5.5rem);line-height:.98}h1 span{displ
 .pick li{padding:12px 14px;border-radius:11px;cursor:pointer}.pick li:hover,.pick li:focus{background:#e3edfb;outline:0}
 .pick li[aria-selected=true]{font-weight:700;color:var(--blue)}
 .ask .btn{margin-top:34px;min-height:62px;padding-inline:32px;font-size:1.15rem}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 48px;margin-top:clamp(56px,8vw,104px);padding-top:28px;border-top:2px solid #ffffff4d}
+.steps{counter-reset:step;list-style:none;padding-left:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 48px;margin-top:clamp(56px,8vw,104px);padding-top:28px;border-top:2px solid #ffffff4d}
 .steps h3{font-size:1.35rem;letter-spacing:-.02em;margin-bottom:8px;line-height:1.2}.steps p{color:#e2ecfb;max-width:32ch}
+.steps li{counter-increment:step;display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:14px;align-content:start}
+.steps li::before{content:counter(step);grid-row:span 2;display:grid;place-items:center;width:40px;height:40px;margin-top:-6px;border-radius:50%;background:#fff;color:var(--deep);font-weight:700;font-size:1.2rem}
 
 /* services along one long pipe */
 .services{position:relative;z-index:1;background:#fff;padding:clamp(80px,11vw,150px) var(--edge) 0}
@@ -141,11 +143,11 @@ footer{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;ma
         <button class="btn btn--white" type="submit"><svg aria-hidden="true"><use href="#wa"/></svg>Send on WhatsApp</button>
       </form>
       <!-- Darren to confirm this is how he works -->
-      <ul class="steps">
+      <ol class="steps">
         <li><h3>You tell me what's wrong</h3><p>Say where you are, and send a photo if you can.</p></li>
-        <li><h3>I reply myself</h3><p>I might ask a question or two, so I know what to bring.</p></li>
+        <li><h3>I respond myself</h3><p>I might ask a question or two, so I know what to bring.</p></li>
         <li><h3>We agree on a time</h3><p>Then I come out and take a look.</p></li>
-      </ul>
+      </ol>
     </section>
 </div>
 
