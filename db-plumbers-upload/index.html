@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- DRAFT: remove the next line when the site goes live, so Google can list it -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<title>DB Plumbers | Plumber in Cape Town, 24/7</title>
+<meta name="description" content="Darren Badenhuizen, qualified plumber in Cape Town. Burst pipes, leaks, geysers, blocked pipes, bathrooms, water tanks and maintenance. Call or WhatsApp 082 393 7747.">
+<link rel="icon" href="images/logo.svg">
+<style>
+html,body{background:#fff}
+@font-face{font-family:Archivo;src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--ink:#14202b;--blue:#1361c4;--deep:#0d4a9a;--mist:#a9c3ee;--soft:#4d5f70;--steel:#d3dde6;--hot:#e2402a;
+--edge:max(20px,calc((100vw - 1240px)/2));--out:cubic-bezier(.16,1,.3,1);--r:clamp(30px,4.4vw,62px);--head:76px}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:110px;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+body{font:400 1.0625rem/1.55 Archivo,system-ui,sans-serif;color:var(--ink);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}ul{list-style:none;padding:0}
+h1,h2,h3{font-weight:700;font-stretch:112%;line-height:1.02;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(2.2rem,5vw,4.2rem)}
+::selection{background:var(--mist);color:var(--ink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+.blue :focus-visible,.contact :focus-visible{outline-color:#fff}
+.skip{position:absolute;left:-999px;z-index:40;background:#fff;padding:12px 18px}.skip:focus{left:12px;top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 26px;border:0;border-radius:99px;font:600 1.0625rem/1.2 Archivo,system-ui,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer;touch-action:manipulation;transition:transform .2s var(--out),background-color .2s}
+.btn svg{width:21px;height:21px;flex:none}.btn:active{transform:scale(.97)}
+.btn--white{background:#fff;color:var(--deep)}.btn--line{box-shadow:inset 0 0 0 2px #fff;color:#fff}.btn--ink{background:var(--ink);color:#fff}
+@media(hover:hover){.btn--white:hover{background:#e3edfb}.btn--line:hover{background:#ffffff24}.btn--ink:hover{background:var(--blue)}}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:32px;height:var(--head);padding:0 var(--edge);background:#fff}
+.logo{display:flex;align-items:center;gap:11px;margin-right:auto;font-weight:700;font-size:1.3rem;line-height:1;letter-spacing:-.03em;text-decoration:none;white-space:nowrap}
+.mini{width:52px;height:auto;flex:none}.fly .mini{visibility:hidden}.logo small{display:block;margin-top:5px;font-weight:500;font-size:.84rem;letter-spacing:0;color:var(--soft)}
+.top nav{display:flex;gap:28px;font-weight:500}.top nav a{padding:12px 0;text-decoration:none;background:linear-gradient(var(--blue),var(--blue)) 0 76%/0 2px no-repeat;transition:background-size .3s var(--out)}
+.top nav a:hover{background-size:100% 2px}
+.top .btn{min-height:46px;padding:10px 20px}
+
+/* hero: the two halves of the logo swing in and lock together, then the logo flies into the header as you scroll */
+.hero{display:grid;grid-template-columns:1fr 1.14fr;gap:clamp(24px,5vw,80px);align-items:center;min-height:calc(100svh - var(--head) - 56px);padding:20px var(--edge) 56px}
+h1{font-size:clamp(2.7rem,min(5.8vw,12svh),5.5rem);line-height:.98}h1 span{display:block;white-space:nowrap}
+.hero p{text-wrap:pretty;margin-top:26px;font-size:1.2rem;max-width:36ch;color:var(--soft)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn--blue{background:var(--blue);color:#fff}.btn--edge{box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink)}
+@media(hover:hover){.btn--blue:hover{background:var(--deep)}.btn--edge:hover{background:var(--ink);color:#fff}}
+.spot{order:-1;width:min(100%,64svh);aspect-ratio:744/683;}
+.big{display:block;width:100%;height:100%;overflow:visible;transform-origin:0 0;position:relative;z-index:25;pointer-events:none}
+.big path{transform-box:view-box}
+.big .d{transform-origin:204px 320px;animation:left 1s .15s cubic-bezier(.5,0,.75,.35) both}
+.big .b{transform-origin:566px 320px;animation:right 1s .15s cubic-bezier(.5,0,.75,.35) both}
+.big .w{transform-origin:390px 713px;animation:base .9s 1.15s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes left{0%{transform:translateX(-620px) rotate(-200deg);opacity:0}15%{opacity:1}72%{transform:none;animation-timing-function:ease-out}83%{transform:translateX(-26px) rotate(-5deg);animation-timing-function:ease-in}100%{transform:none}}
+@keyframes right{0%{transform:translateY(-640px) rotate(150deg);opacity:0}15%{opacity:1}72%{transform:none;animation-timing-function:ease-out}83%{transform:translateX(26px) rotate(5deg);animation-timing-function:ease-in}100%{transform:none}}
+@keyframes base{from{transform:scaleX(0)}}
+.blue{position:relative;z-index:2;background:var(--blue);color:#fff}
+
+/* WhatsApp sentence */
+.ask{padding:clamp(60px,8vw,110px) var(--edge) clamp(70px,9vw,120px)}
+.ask__line{font-weight:700;font-stretch:108%;font-size:clamp(2rem,5.2vw,4.5rem);line-height:1.28;letter-spacing:-.035em}
+.pick{position:relative;display:inline-block;max-width:100%}
+.pick__btn{display:inline-flex;align-items:center;gap:.3em;padding:0 .34em;border:0;border-radius:.24em;background:#fff;color:var(--deep);font:inherit;line-height:1.16;letter-spacing:inherit;cursor:pointer;transition:background-color .2s}
+.pick__btn:hover{background:#e3edfb}.pick__btn svg{width:.36em;flex:none}
+.pick input{width:min(9em,100%);padding:0 .3em;border:0;border-radius:.24em;background:#fff;color:var(--deep);font:inherit;line-height:1.16;letter-spacing:inherit}
+.pick input::placeholder{color:#6d88ad}
+.pick ul{position:absolute;left:0;top:calc(100% + 8px);z-index:5;width:max-content;min-width:250px;max-width:calc(100vw - 32px);overflow:auto;padding:8px;border-radius:18px;background:#fff;color:var(--ink);box-shadow:0 18px 50px #06275659;font:500 1.0625rem/1.3 Archivo,sans-serif;letter-spacing:0}
+.pick ul.up{top:auto;bottom:calc(100% + 8px)}
+.pick li{padding:12px 14px;border-radius:11px;cursor:pointer}.pick li:hover,.pick li:focus{background:#e3edfb;outline:0}
+.pick li[aria-selected=true]{font-weight:700;color:var(--blue)}
+.ask .btn{margin-top:34px;min-height:62px;padding-inline:32px;font-size:1.15rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 48px;margin-top:clamp(56px,8vw,104px);padding-top:28px;border-top:2px solid #ffffff4d}
+.steps h3{font-size:1.35rem;letter-spacing:-.02em;margin-bottom:8px;line-height:1.2}.steps p{color:#e2ecfb;max-width:32ch}
+
+/* services along one long pipe */
+.services{position:relative;z-index:1;background:#fff;padding:clamp(80px,11vw,150px) var(--edge) 0}
+.run{--p:30px;position:relative;margin-top:clamp(30px,4vw,56px)}
+.run>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.run path{fill:none;stroke-linejoin:round}
+.plan{stroke:#c3d0db;stroke-width:2px;stroke-dasharray:3 9;stroke-linecap:round}.tube{stroke:var(--blue);stroke-width:var(--p)}.shine{stroke:#5b96e3;stroke-width:calc(var(--p)*.2)}
+.run rect{fill:var(--ink);transform-box:fill-box;transform-origin:center;transform:scale(0) rotate(90deg);transition:transform .45s cubic-bezier(.2,1.7,.4,1)}.run rect.on{transform:none}
+.job{position:relative;display:flex;gap:40px;align-items:center;justify-content:space-between;min-height:230px;padding:52px 0 calc(52px + var(--p)) 92px}
+.job:nth-child(even){flex-direction:row-reverse;padding-inline:0 92px;text-align:right}
+.job h3{font-size:clamp(1.9rem,4.4vw,3.6rem)}.job p{text-wrap:balance;margin-top:12px;font-size:1.16rem;color:var(--soft)}
+.job a{display:inline-block;margin-top:12px;padding:6px 0;font-weight:600;color:#c22f1b;text-underline-offset:4px}
+.pics{display:flex;gap:14px;flex:none;width:60%}.pics img{height:auto;align-self:flex-start;min-width:0;border-radius:16px}.pics.one{width:46%}
+.job:last-child{padding-bottom:110px}
+
+/* Darren */
+.about{position:relative;z-index:4;background:var(--ink);color:#fff;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,96px);align-items:center;padding:clamp(70px,9vw,120px) var(--edge)}
+.about img{width:100%;height:auto;border-radius:20px}
+.about h2{font-size:clamp(2.1rem,4.5vw,3.9rem)}.about p{margin-top:24px;font-size:1.16rem;max-width:46ch;color:#d5dde5}
+blockquote{margin-top:40px;padding-top:28px;border-top:2px solid #ffffff33;font-weight:600;font-size:clamp(1.4rem,2.4vw,1.9rem);line-height:1.25;letter-spacing:-.02em}
+cite{display:block;margin-top:10px;font:400 1rem/1.5 Archivo,sans-serif;letter-spacing:0;color:#d5dde5}
+
+/* contact */
+.contact{position:relative;z-index:5;background:var(--blue);color:#fff;padding:clamp(50px,7vw,90px) var(--edge) 34px}
+.num{display:block;width:max-content;margin:16px 0 30px;font-weight:800;font-stretch:118%;font-size:clamp(2.9rem,min(11.4vw,9.1rem),9.1rem);line-height:1;letter-spacing:-.055em;text-decoration:none;white-space:nowrap}
+.contact h2{font-size:clamp(1.5rem,2.6vw,2.1rem);letter-spacing:-.025em}
+.reach{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}.reach p{max-width:62ch}
+footer{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;margin-top:clamp(50px,7vw,90px);padding-top:22px;border-top:2px solid #ffffff4d;font-size:.95rem}
+.bar{display:none}
+
+@media(max-width:900px){.top nav{display:none}.about{grid-template-columns:1fr}}
+@media(max-width:720px){
+ :root{--head:66px}.mini{width:46px}.top .btn{display:none}
+ .hero{grid-template-columns:1fr;align-content:center;gap:26px;min-height:calc(100svh - var(--head) - 74px);padding-block:14px 34px}
+ .spot{width:min(74%,37svh);margin-inline:auto}h1{font-size:clamp(2.4rem,min(12vw,7.4svh),3.6rem)}.hero p{margin-top:14px;font-size:1.08rem}.hero .cta{display:none}.ask{padding-top:56px}
+ .steps{grid-template-columns:1fr}.ask .btn{width:100%}
+ .run{--p:18px}.job,.job:nth-child(even){flex-direction:column;align-items:flex-start;gap:24px;min-height:0;padding:34px 0 52px 42px}.job:nth-child(even){align-items:flex-end;padding-inline:0 42px}
+ .pics,.pics.one{width:100%;flex-direction:column}.pics img{width:100%;flex:none!important}.job:last-child{padding-bottom:80px}
+ .reach .btn{width:100%}.contact{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+ .bar{position:fixed;inset:auto 0 0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -6px 24px #06275626}
+ .bar .btn{min-height:52px}.bar .btn--blue{background:var(--blue);color:#fff}
+}
+@media(min-width:721px) and (max-aspect-ratio:1/1){.hero{min-height:0;padding-block:50px 80px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm0 18.200c-1.500 0-2.900-.4-4.100-1.100l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100-1.400-.7-2.400-1.300-3.300-2.900-.2-.4.2-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.300-.2.300-.9.900-.9 2.200s.9 2.500 1.100 2.700c.1.200 1.800 2.800 4.500 3.900 1.700.7 2.300.8 3.100.7.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200-.1-.1-.3-.2-.5-.3z"/></symbol><symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" d="M21 16.500v2.700a1.800 1.800 0 0 1-2 1.800A17.500 17.500 0 0 1 3 5a1.800 1.800 0 0 1 1.800-2h2.700a1.800 1.800 0 0 1 1.800 1.500c.1.900.3 1.700.6 2.500a1.800 1.800 0 0 1-.4 1.900L8.400 10a14 14 0 0 0 5.600 5.600l1.100-1.100a1.800 1.800 0 0 1 1.900-.4c.8.300 1.600.5 2.500.6a1.800 1.800 0 0 1 1.500 1.800z"/></symbol></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="#top"><svg class="mini" viewBox="18 30 744 683" aria-hidden="true"><path class="w" fill="#9db0d8" d="M18 713V620A128 116 0 0 0 144 505H152A122.500 115 0 0 0 397 505H405A123 115 0 0 0 651 505H659A122 115 0 0 0 762 618V713Z"/><path class="d" fill="#363636" fill-rule="evenodd" d="M246 30H400V478H310V437C282 472 246 490 204 490C120 490 69 425 69 322C69 215 120 148 200 148C242 148 275 165 300 196V118Q300 88 270 88H246ZM300 320C300 255 285 219 255 219C225 219 210 255 210 320C210 385 225 421 255 421C285 421 300 385 300 320Z"/><path class="b" fill="#363636" fill-rule="evenodd" d="M386 30H472V195C498 165 532 148 572 148C652 148 702 215 702 322C702 425 650 490 566 490C530 490 500 478 476 457V478H386ZM471 320C471 385 486 421 516 421C546 421 561 385 561 320C561 255 546 219 516 219C486 219 471 255 471 320Z"/></svg><span>DB Plumbers<small>&amp; General Maintenance</small></span></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#about">Owner</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn--ink" href="tel:+27823937747"><svg aria-hidden="true"><use href="#phone"/></svg>082 393 7747</a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div>
+    <h1><span>Water in the</span> <span>wrong place?</span> <span>Call Darren.</span></h1>
+    <p>I'm a qualified plumber in Cape Town, based in Brackenfell. For emergencies, you can reach me 24/7.</p>
+    <div class="cta"><a class="btn btn--blue" href="tel:+27823937747"><svg aria-hidden="true"><use href="#phone"/></svg>Call me</a><a class="btn btn--edge" href="https://wa.me/27823937747?text=Hi%20Darren%2C%20I%20found%20your%20website%20and%20I%20need%20a%20plumber." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp me</a></div>
+  </div>
+  <div class="spot" id="spot"><svg class="big" viewBox="18 30 744 683" aria-hidden="true"><path class="w" fill="#9db0d8" d="M18 713V620A128 116 0 0 0 144 505H152A122.500 115 0 0 0 397 505H405A123 115 0 0 0 651 505H659A122 115 0 0 0 762 618V713Z"/><path class="d" fill="#363636" fill-rule="evenodd" d="M246 30H400V478H310V437C282 472 246 490 204 490C120 490 69 425 69 322C69 215 120 148 200 148C242 148 275 165 300 196V118Q300 88 270 88H246ZM300 320C300 255 285 219 255 219C225 219 210 255 210 320C210 385 225 421 255 421C285 421 300 385 300 320Z"/><path class="b" fill="#363636" fill-rule="evenodd" d="M386 30H472V195C498 165 532 148 572 148C652 148 702 215 702 322C702 425 650 490 566 490C530 490 500 478 476 457V478H386ZM471 320C471 385 486 421 516 421C546 421 561 385 561 320C561 255 546 219 516 219C486 219 471 255 471 320Z"/></svg></div>
+</section>
+<div class="blue">
+    <section class="ask" aria-label="Send Darren a message">
+      <form id="ask">
+        <div class="ask__line">Hi Darren, I need help with <span class="pick" data-name="job"><input type="text" aria-label="What you need help with" placeholder="type the problem" maxlength="80" autocomplete="off" enterkeyhint="done" hidden><button type="button" class="pick__btn" aria-haspopup="listbox" aria-expanded="false" aria-label="What you need help with: my geyser"><span>my geyser</span><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><ul role="listbox" aria-label="What you need help with" hidden><li role="option" tabindex="-1" aria-selected="true">my geyser</li><li role="option" tabindex="-1" aria-selected="false">a burst pipe</li><li role="option" tabindex="-1" aria-selected="false">a leak</li><li role="option" tabindex="-1" aria-selected="false">a blocked pipe</li><li role="option" tabindex="-1" aria-selected="false">a new bathroom</li><li role="option" tabindex="-1" aria-selected="false">a water tank</li><li role="option" tabindex="-1" aria-selected="false">my gutters</li><li role="option" tabindex="-1" aria-selected="false">new flooring</li><li role="option" tabindex="-1" aria-selected="false" data-other>Other (type it in)</li></ul></span> and I'm in <span class="pick" data-name="area"><input type="text" aria-label="Your area" placeholder="type your area" maxlength="80" autocomplete="off" enterkeyhint="done" hidden><button type="button" class="pick__btn" aria-haspopup="listbox" aria-expanded="false" aria-label="Your area: Brackenfell"><span>Brackenfell</span><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><ul role="listbox" aria-label="Your area" hidden><li role="option" tabindex="-1" aria-selected="true">Brackenfell</li><li role="option" tabindex="-1" aria-selected="false">Kraaifontein</li><li role="option" tabindex="-1" aria-selected="false">Kuils River</li><li role="option" tabindex="-1" aria-selected="false">Durbanville</li><li role="option" tabindex="-1" aria-selected="false">Bellville</li><li role="option" tabindex="-1" aria-selected="false">Goodwood</li><li role="option" tabindex="-1" aria-selected="false">Claremont</li><li role="option" tabindex="-1" aria-selected="false">Newlands</li><li role="option" tabindex="-1" aria-selected="false">Rondebosch</li><li role="option" tabindex="-1" aria-selected="false">Constantia</li><li role="option" tabindex="-1" aria-selected="false" data-other>Other (type it in)</li></ul></span></div>
+        <button class="btn btn--white" type="submit"><svg aria-hidden="true"><use href="#wa"/></svg>Send on WhatsApp</button>
+      </form>
+      <!-- Darren to confirm this is how he works -->
+      <ul class="steps">
+        <li><h3>You tell me what's wrong</h3><p>Say where you are, and send a photo if you can.</p></li>
+        <li><h3>I reply myself</h3><p>I might ask a question or two, so I know what to bring.</p></li>
+        <li><h3>We agree on a time</h3><p>Then I come out and take a look.</p></li>
+      </ul>
+    </section>
+</div>
+
+<section class="services" id="services">
+  <h2>From burst pipes to new floors.</h2>
+  <div class="run" id="run">
+    <ul>
+      <li class="job"><div><h3>Leaks and burst pipes</h3><p>Found and fixed.</p><a href="tel:+27823937747">Burst right now? Call 082 393 7747</a></div></li>
+      <li class="job"><div><h3>Blocked pipes</h3><p>Cleared at your home or business.</p></div></li>
+      <li class="job"><div><h3>Geysers</h3><p>New geysers, repairs and maintenance.</p></div></li>
+      <li class="job"><div><h3>Bathrooms</h3><p>New basins, baths, showers and toilets.</p></div><div class="pics"><img style="flex:1397 1 0" width="1397" height="1575" src="images/bathroom-basin.jpg" alt="A white basin under a backlit mirror" loading="lazy"><img style="flex:2853 1 0" width="1250" height="690" src="images/bathroom.jpg" alt="A bathroom with two basins and large framed mirrors" loading="lazy"></div></li>
+      <li class="job"><div><h3>Water tanks and gutters</h3><p>Catch and store your own rainwater.</p></div><div class="pics one"><img width="1248" height="1031" src="images/water-tank.jpg" alt="A rainwater tank fed by a gutter pipe" loading="lazy"></div></li>
+      <li class="job"><div><h3>Floors and maintenance</h3><p>Laminate, vinyl, carpentry and odd jobs.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <img src="images/darren.jpg" width="1536" height="1152" alt="Darren standing next to the DB Plumbers van" loading="lazy">
+  <div>
+    <h2>Hi, I'm Darren.</h2>
+    <!-- Add Darren's own story here once he sends it -->
+    <p>I'm a qualified plumber based in Brackenfell. I fix leaks, geysers and blocked pipes, fit new bathrooms, and help with general maintenance around the home. Tell me what's going on, and we'll take it from there.</p>
+    <!-- A real Google review, word for word. Never change the words. -->
+    <blockquote>“Skilled, professional, efficient”<cite>Monique Lottriet, <a href="https://www.google.com/maps/search/?api=1&amp;query=DB+Plumbers+39+Welgelee+St" target="_blank" rel="noopener">on Google</a></cite></blockquote>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Save this number before you need it.</h2>
+  <a class="num" href="tel:+27823937747">082 393 7747</a>
+  <div class="reach">
+    <!-- Areas are our guess: Darren to confirm -->
+    <p>Brackenfell, Kraaifontein, Kuils River, Durbanville, Bellville, Goodwood, Claremont, Newlands, Rondebosch and Constantia.</p>
+    <a class="btn btn--white" href="https://wa.me/27823937747?text=Hi%20Darren%2C%20I%20found%20your%20website%20and%20I%20need%20a%20plumber." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp me</a>
+  </div>
+  <footer><span>DB Plumbers &amp; General Maintenance, Brackenfell, Cape Town</span><span>Website by <strong>Ellipsis Creative</strong></span></footer>
+</section>
+</main>
+
+<div class="bar"><a class="btn btn--ink" href="tel:+27823937747"><svg aria-hidden="true"><use href="#phone"/></svg>Call</a><a class="btn btn--blue" href="https://wa.me/27823937747?text=Hi%20Darren%2C%20I%20found%20your%20website%20and%20I%20need%20a%20plumber." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a></div>
+<script>
+// "Tell me what you need": two small menus, each with an "Other" option you can type into.
+// The finished sentence opens in WhatsApp, ready to send.
+const NUMBER = '27823937747';
+const form = document.getElementById('ask');
+
+const picks = [...form.querySelectorAll('.pick')].map((root) => {
+  const button = root.querySelector('button');
+  const label = button.querySelector('span');
+  const input = root.querySelector('input');
+  const list = root.querySelector('ul');
+  const options = [...list.children];
+  const name = list.getAttribute('aria-label');
+
+  const close = (refocus) => {
+    if (list.hidden) return;
+    list.hidden = true;
+    button.setAttribute('aria-expanded', 'false');
+    if (refocus) button.focus();
+  };
+
+  const open = () => {
+    picks.forEach((pick) => pick.close());
+    list.hidden = false;
+    list.classList.remove('up');
+    list.style.left = '0px';
+    button.setAttribute('aria-expanded', 'true');
+
+    // Keep the menu on screen: open upwards if there's no room below, and never run off the side.
+    const bar = document.querySelector('.bar').offsetHeight;
+    const pill = root.getBoundingClientRect();
+    const below = window.innerHeight - bar - pill.bottom;
+    const above = pill.top - document.querySelector('.top').offsetHeight;
+    list.style.maxHeight = `${Math.min(500, Math.max(below, above) - 16)}px`;
+    list.classList.toggle('up', below < list.offsetHeight + 16 && above > below);
+    const spill = pill.left + list.offsetWidth + 14 - document.documentElement.clientWidth;
+    if (spill > 0) list.style.left = `${-spill}px`;
+
+    (options.find((o) => o.getAttribute('aria-selected') === 'true') || options[0]).focus({ preventScroll: true });
+  };
+
+  const choose = (option) => {
+    const other = 'other' in option.dataset;
+    options.forEach((o) => o.setAttribute('aria-selected', String(o === option)));
+    input.hidden = !other;
+    label.hidden = other;
+    if (!other) label.textContent = option.textContent;
+    button.setAttribute('aria-label', other ? `${name}: choose from the list` : `${name}: ${option.textContent}`);
+    close(!other);
+    if (other) input.focus();
+  };
+
+  button.addEventListener('click', () => (list.hidden ? open() : close(true)));
+  button.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault();
+      open();
+    }
+  });
+  list.addEventListener('click', (event) => {
+    const option = event.target.closest('li');
+    if (option) choose(option);
+  });
+  list.addEventListener('keydown', (event) => {
+    const at = options.indexOf(document.activeElement);
+    const last = options.length - 1;
+    const moves = { ArrowDown: Math.min(at + 1, last), ArrowUp: Math.max(at - 1, 0), Home: 0, End: last };
+    if (event.key in moves) {
+      event.preventDefault();
+      options[moves[event.key]].focus();
+    } else if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      choose(options[at]);
+    } else if (event.key === 'Escape') {
+      close(true);
+    } else if (event.key === 'Tab') {
+      close(true);
+    }
+  });
+  input.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter') {
+      event.preventDefault();
+      input.blur();
+    }
+  });
+
+  return {
+    root,
+    close,
+    input,
+    get value() {
+      return input.hidden ? label.textContent : input.value.trim();
+    },
+  };
+});
+
+document.addEventListener('pointerdown', (event) => {
+  picks.forEach((pick) => {
+    if (!pick.root.contains(event.target)) pick.close();
+  });
+});
+
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  const empty = picks.find((pick) => !pick.value);
+  if (empty) {
+    empty.input.focus(); // "Other" was chosen but nothing typed yet
+    return;
+  }
+  const [job, area] = picks.map((pick) => pick.value);
+  const message = `Hi Darren, I need help with ${job} and I'm in ${area}.`;
+  window.open(`https://wa.me/${NUMBER}?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+});
+
+</script>
+<script>
+// The logo: once its halves have locked together, it shrinks into the header as you scroll.
+{
+  const root = document.documentElement;
+  const spot = document.getElementById('spot');
+  const big = spot.querySelector('.big');
+  const mini = document.querySelector('.mini');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let queued = false;
+  const place = () => {
+    queued = false;
+    const from = spot.getBoundingClientRect(), to = mini.getBoundingClientRect();
+    const startY = from.top + scrollY; // where it sits before any scrolling
+    // Its bottom edge rises at exactly the speed of the page, so it never runs over the words.
+    const e = Math.min(1, Math.max(0, scrollY / Math.max(1, startY + from.height - to.bottom)));
+    const x = from.left + (to.left - from.left) * e, y = startY + (to.top - startY) * e;
+    const k = 1 + (to.width / from.width - 1) * e;
+    big.style.transform = `translate(${x - from.left}px,${y - from.top}px) scale(${k})`;
+    big.style.visibility = e === 1 ? 'hidden' : '';
+    root.classList.toggle('fly', e < 1);
+  };
+  const wake = () => { if (!queued) { queued = true; requestAnimationFrame(place); } };
+  if (!calm) {
+    place();
+    addEventListener('scroll', wake, { passive: true });
+    addEventListener('resize', wake);
+  }
+}
+
+// The pipe: it builds itself between the services as you scroll, and each joint snaps on as the pipe reaches it.
+{
+  const run = document.getElementById('run');
+  const jobs = [...run.querySelectorAll('.job')];
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('aria-hidden', 'true');
+  run.prepend(svg);
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let tubes = [], joints = [], length = 0, shown = 0, frame = 0;
+
+  const draw = () => {
+    const W = run.clientWidth, H = run.clientHeight, p = parseFloat(getComputedStyle(run).getPropertyValue('--p'));
+    const left = p / 2, right = W - p / 2, r = p * 1.5, bend = r * 1.6232; // length of one rounded corner
+    let d = `M${left} 0`, rects = '', at = 0, lastY = 0;
+    const joint = (x, y, flat) => {
+      const a = p + 12, b = p * 0.4;
+      rects += `<rect data-at="${at}" x="${x - (flat ? b : a) / 2}" y="${y - (flat ? a : b) / 2}" width="${flat ? b : a}" height="${flat ? a : b}" rx="3"/>`;
+    };
+    joint(left, p * 0.2);
+    jobs.slice(0, -1).forEach((job, i) => {
+      const y = job.offsetTop + job.offsetHeight - p / 2;
+      const from = i % 2 ? right : left, to = i % 2 ? left : right, s = i % 2 ? -1 : 1;
+      d += `L${from} ${y - r}Q${from} ${y} ${from + s * r} ${y}L${to - s * r} ${y}Q${to} ${y} ${to} ${y + r}`;
+      at += y - r - lastY; joint(from, y - r);
+      at += bend; joint(from + s * r, y, true);
+      at += W - p - 2 * r; joint(to - s * r, y, true);
+      at += bend; joint(to, y + r);
+      lastY = y + r;
+    });
+    d += `L${right} ${H + 2}`;
+    svg.innerHTML = `<path class="plan" d="${d}"/><path class="tube" d="${d}"/><path class="shine" d="${d}"/>${rects}`;
+    tubes = [...svg.querySelectorAll('.tube,.shine')];
+    joints = [...svg.querySelectorAll('rect')];
+    length = tubes[0].getTotalLength();
+    tubes.forEach((t) => { t.style.strokeDasharray = `${length} ${length}`; });
+    paint();
+  };
+  const target = () => {
+    const box = run.getBoundingClientRect();
+    return Math.min(1, Math.max(0, (innerHeight * 0.78 - box.top) / box.height));
+  };
+  const paint = () => {
+    tubes.forEach((t) => { t.style.strokeDashoffset = length * (1 - shown); });
+    joints.forEach((j) => j.classList.toggle('on', shown > 0 && length * shown >= +j.dataset.at));
+  };
+  const tick = () => {
+    const goal = calm ? 1 : target();
+    shown += (goal - shown) * 0.14;
+    if (Math.abs(goal - shown) < 0.0005) shown = goal;
+    paint();
+    frame = shown === goal ? 0 : requestAnimationFrame(tick);
+  };
+  const wake = () => { if (!frame) frame = requestAnimationFrame(tick); };
+  new ResizeObserver(() => { draw(); wake(); }).observe(run);
+  addEventListener('scroll', wake, { passive: true });
+}
+</script>
+</body>
+</html>
